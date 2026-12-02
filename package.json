@@ -1,0 +1,53 @@
+{
+  "name": "dsh-quick-buttons",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "One-click prompt and shell-command buttons that belong to a single conversation, created by the agent and removable by the user.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "store.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "LICENSE",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "FuKeWang",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FuKeWang/dsh-quick-buttons.git"
+  },
+  "homepage": "https://github.com/FuKeWang/dsh-quick-buttons#readme",
+  "bugs": {
+    "url": "https://github.com/FuKeWang/dsh-quick-buttons/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "quick-buttons",
+    "prompt",
+    "shell"
+  ]
+}
