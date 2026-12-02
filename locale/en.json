@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Quick buttons",
+    "description": "Keeps one-click buttons for a single conversation in a small floating panel at the right edge. The agent creates buttons on request, you can delete any of them, and clicking one sends its instruction or runs its command and reports the result in a popup that closes itself.",
+    "detail": "docs/DETAIL.md"
+  }
+}
