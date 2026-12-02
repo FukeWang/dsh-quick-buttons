@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Quick buttons">
+  <rect x="2" y="8" width="32" height="20" rx="7" fill="#1F6FEB"/>
+  <rect x="2" y="8" width="32" height="20" rx="7" fill="none" stroke="#0B3D91" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M20.4 12.2 13.6 20h5.1l-2.9 6.6 8.4-8.9h-5.4l1.6-5.5Z" fill="#FFFFFF"/>
+</svg>
